@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+ <script src="netflix.js"></script>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <h1 class="logo">Netflix</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">TV Shows</a>
+      <a href="#">Movies</a>
+      <a href="#">My List</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Unlimited movies, TV shows, and more</h2>
+      <p>Starts at ₦2,500. Cancel anytime.</p>
+      <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+<form class="email-form" id="emailForm">
+  <input type="email" placeholder="Email address" required>
+  <button type="submit">Get Started</button>
+</form>
+    </div>
+    </section>
+
+  <!-- MOVIES SECTION -->
+<section class="movies">
+  <h3>Trending Now</h3>
+
+ <!-- Left arrow -->
+  <button class="scroll-btn left">&#10094;</button>
+  <button class="scroll-btn right">&#10095;</button>
+
+  <div class="movie-row">
+   <div class="movie">
+  <img src="https://image.tmdb.org/t/p/w300/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg" alt="The ShawShank Redemption" data-movie="The ShawShank Redemption">
+</div>
+
+<div class="movie">
+  <img src="https://image.tmdb.org/t/p/w300/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg" alt="Wonder-Woman" data-movie="Wonder-Woman">
+</div>
+
+<div class="movie">
+  <img src="https://image.tmdb.org/t/p/w300/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg" alt="AD ASTRA" data-movie="AD ASTRA">
+</div>
+
+<div class="movie">
+  <img src="https://image.tmdb.org/t/p/w300/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg" alt="Doctor Strange" data-movie="Doctor Strange">
+</div>
+
+<div class="movie">
+  <img src="https://image.tmdb.org/t/p/w300/rTh4K5uw9HypmpGslcKd4QfHl93.jpg" alt="Cruella" data-movie="Cruella">
+</div>
+
+  </div>
+</section>
+
+ <!-- MOVIE MODAL -->
+  <div id="movieModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modalTitle">Movie Title</h2>
+      <p id="modalDetails">Genre | Age | Duration</p>
+      <p id="modalDescription">Description goes here...</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="bottom">© 2026 Netflix Clone | Built with HTML & CSS</p>
+  </footer>
+</body>
+</html>
